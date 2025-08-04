@@ -1,0 +1,56 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Namaste", "Hey there", "Good morning",
+        "Kaise ho", "How are you", "Hola", "Adaab"
+      ],
+      "responses": [
+        "Hello! Main HealthBot hun. Aapka personal diet assistant!",
+        "Namaste! Diet planning mein help chahiye?",
+        "Hey! Ready to get healthy? Let's start!"
+      ]
+    },
+    {
+      "tag": "diet_planning",
+      "patterns": [
+        "I want to lose weight", "Weight loss diet",
+        "Mujhe weight kam karna hai", "Diet plan chahiye",
+        "Help me gain weight", "Muscle gain diet",
+        "Healthy diet plan", "What should I eat"
+      ],
+      "responses": [
+        "Great! Weight loss ke liye healthy diet plan banate hain. Pehle aapki details chahiye.",
+        "Bilkul! Aapke goals ke according perfect diet plan milega.",
+        "Let's create your personalized meal plan!"
+      ]
+    },
+    {
+      "tag": "bmi_calculation",
+      "patterns": [
+        "Calculate my BMI", "BMI kya hai",
+        "What is my ideal weight", "Am I overweight",
+        "Body mass index", "Height weight ratio"
+      ],
+      "responses": [
+        "BMI calculate karne ke liye height aur weight batao.",
+        "BMI = Weight(kg) / Height(m)². Aapka BMI calculate karte hain!"
+      ]
+    },
+    {
+      "tag": "food_suggestions",
+      "patterns": [
+        "What to eat for breakfast", "Lunch ideas",
+        "Dinner suggestions", "Healthy snacks",
+        "Protein rich foods", "Low calorie foods",
+        "Vegetarian options", "Non-veg diet"
+      ],
+      "responses": [
+        "Breakfast mein oats, fruits, eggs perfect hain!",
+        "Lunch ke liye dal-chawal, sabzi, salad try karo.",
+        "Healthy snacking ke liye nuts aur fruits best hain!"
+      ]
+    }
+  ]
+}
